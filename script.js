@@ -75,9 +75,10 @@ document.addEventListener('DOMContentLoaded', () => {
         });
         
         card.addEventListener('mouseleave', () => {
-            card.style.transform = 'translateY(0)';
-            card.style.borderColor = 'var(--border)';
-            card.style.boxShadow = 'none';
+            // Clear the hover styles so the CSS (including featured cards) takes over again
+            card.style.transform = '';
+            card.style.borderColor = '';
+            card.style.boxShadow = '';
         });
     });
 
